@@ -2,6 +2,8 @@
 
 各問題の答えから、GitHub 上の証明と検証手順、Zenodo に保存した引用用の版に進めます。
 
+[先行研究との照合と、版ごとの公開時刻](PRIORITY.md)
+
 | 問い | 結果 | 証明と再現手順 |
 |---|---|---|
 | 使用できる数字を自由に選んだとき、整数の表し方の数は一定のべき乗則に従うか | **任意の整数基数と有限な非負の数字集合**（0 と正の数字を含む）に対して必要十分条件を証明した。成立すれば指数と先頭係数も有限計算で得られる。 | [日本語の証明と判定器](https://github.com/Crazykimwipe/radix-digit-growth/blob/v1.1.0/general-radix/README.ja.md) · [Coons の問い・第3節](https://arxiv.org/html/2611.08109v1#S3) · [DOI](https://doi.org/10.5281/zenodo.24687597) |
