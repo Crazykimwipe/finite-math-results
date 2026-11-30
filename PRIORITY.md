@@ -12,6 +12,12 @@
 
 ## 主張ごとの照合
 
+2026年12月1日 01:18:32 JST、Chee が第 IV 節で問うた最小アルファベット閾値を、すべての語長で与える証明を公開しました。Wu と Peng はこれに先立ち、閾値が $n^2/2+O(n)$ であることを証明し、$n\ge12$ の大きな例外を明示しました。今回、その例外が最後であることを証明し、短い語長も含めて閾値を決定しました。[Chee の問題文](https://arxiv.org/html/2611.28776v2#S4) · [Wu・Peng の先行結果](https://doi.org/10.5281/zenodo.24590143) · [GitHub Release](https://github.com/Crazykimwipe/non-overlapping-code-thresholds/releases/tag/v1.0.0) · [版別 DOI](https://doi.org/10.5281/zenodo.24690071)
+
+同日 01:18:31 JST、固定アルファベットの非重複符号で正の対数補正を達成する明示的な構成を公開しました。古典的な Gilbert–Levenshtein 構成が最適になる語長が無限個あるかという Blackburn の問いに対し、最初の $N$ 個のうち該当し得る語長が $O_q(\sqrt N)$ 個であることを示しました。無限個かどうかと、最大符号自身の二次項は引き続き未決着です。[Blackburn の原文](https://arxiv.org/html/2611.21913v2#S1) · [GitHub Release](https://github.com/Crazykimwipe/non-overlapping-codes-second-order/releases/tag/v1.0.0) · [版別 DOI](https://doi.org/10.5281/zenodo.24690069)
+
+同日 01:18:16 JST に公開した漸近構成の改訂版では、全アルファベットで一様な構成の適用範囲を $n\ge4096$ と明示し、長さ7の計算を独立ノートにまとめました。[GitHub Release](https://github.com/Crazykimwipe/non-overlapping-codes/releases/tag/v2.0.0) · [改訂版 DOI](https://doi.org/10.5281/zenodo.24690063)
+
 2026年12月1日 00:25:25 JST、非重複符号の全長にわたる漸近構成を公開しました。2013年の Chee らは最適値の同じ下限をすでに記載し、その具体的な符号族の証明では長さを部分列に沿って選んでいます。今回の成果は、すべての十分大きな長さでの構成と誤差評価、および2024年の Blackburn らが例示した長さ列での厳密な改善です。[先行研究の照合](https://github.com/Crazykimwipe/non-overlapping-codes/blob/v1.0.0/related-work.md) · [v1.0.0](https://github.com/Crazykimwipe/non-overlapping-codes/releases/tag/v1.0.0) · [版 DOI](https://doi.org/10.5281/zenodo.24688725)
 
 - **Newman 多項式。** Protasov と Wang の2018年論文の §6、問題1は、すべての Newman 2-円分多項式が二項式積かを問うています。同節では、より広い Newman 円分多項式のクラスについて Borwein と Choi の私信による数値例が言及されています。Billey と Swanson の公開列挙も、今回の多項式を含む広いクラスを次数18まで扱います。先取権の対象は、**この多項式が問題1の反例であることを明示し、次数13の最小性と一意性を証明したこと**です。多項式そのものの初出は確認していません。[Protasov–Wang §6](https://doi.org/10.1070/SM9045) · [Billey–Swanson §6 と付録](https://arxiv.org/abs/2305.07620) · [付属の列挙コード](https://sites.math.washington.edu/~billey/papers/CGFs/)
