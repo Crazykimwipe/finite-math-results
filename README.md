@@ -4,7 +4,7 @@
 
 | 問い | 結果 | 証明と再現手順 |
 |---|---|---|
-| 円周上の少数の目盛りで、すべての差を表せるか | 512個の位置なら27点、1,024個なら39点の目盛りで足りる。文字列の接尾辞配列構築で使う差被覆の具体例。最小点数の判定は残る。 | [目盛りと再現手順](https://github.com/Crazykimwipe/cyclic-difference-covers) · [接尾辞配列の原論文・表2](https://www.cs.helsinki.fi/u/tpkarkka/publications/jacm05-revised.pdf) |
+| 円周上の少数の目盛りで、すべての差を表せるか | 512個の位置なら27点、1,024個なら39点の目盛りで足りる。文字列の接尾辞配列構築で使う差被覆の具体例。最小点数の判定は残る。 | [目盛りと再現手順](https://github.com/Crazykimwipe/cyclic-difference-covers/tree/v1.0.0) · [接尾辞配列の原論文・表2](https://www.cs.helsinki.fi/u/tpkarkka/publications/jacm05-revised.pdf) |
 | 反魔方陣を魔方陣の中央に置けるか | 一重の整数枠はすべてのサイズで不可能。4×4 では一律に 24 を加えれば**二重枠で必ず** 1〜64 の魔方陣にできる。 | [一重枠の証明と Lean](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.0) · [二重枠の構成と 8×8 の実例](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.0/two-rings) |
 | 連続する81個のパンデジタル数で作る9×9魔方陣の和は何種類か | **10種類**。最小は 9,345,821,706。14候補すべてに盤面か不可能性の証明がある。最大の盤面は Peter Kogel が2016年に発表。 | [全候補と盤面](https://github.com/Crazykimwipe/pandigital-magic-squares/tree/v2.0.0#complete-classification) · [出題文](https://primepuzzles.net/puzzles/puzz_849.htm) |
 | 階段状に角を切った長方形を棒で敷き詰められるか | 切り込みのサイズ、長方形の寸法、水平・垂直の棒の長さから判定できる。単位幅で2段以上切ると長さ3以上の同じ棒ではすべて不可能。 | [判定表・図・証明](https://github.com/Crazykimwipe/staircase-corner-bar-tilings/tree/v1.0.0) |
