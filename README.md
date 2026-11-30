@@ -8,9 +8,9 @@
 |---|---|---|
 | 使用できる数字を自由に選んだとき、整数の表し方の数は一定のべき乗則に従うか | **任意の整数基数と有限な非負の数字集合**（0 と正の数字を含む）に対して必要十分条件を証明した。成立すれば指数と先頭係数も有限計算で得られる。 | [日本語の証明と判定器](https://github.com/Crazykimwipe/radix-digit-growth/blob/v1.1.0/general-radix/README.ja.md) · [Coons の問い・第3節](https://arxiv.org/html/2611.08109v1#S3) · [DOI](https://doi.org/10.5281/zenodo.24687597) |
 | 形が $1+x^a$ の二項式の積で、すべての Newman 2-円分多項式を表せるか | **表せない**。2018年の Protasov–Wang の予想に対する最小次数は13。唯一の最小反例には 1 次と 2 次の項があり、3 次の項がない。 | [8項の反例と日本語の証明](https://github.com/Crazykimwipe/radix-digit-growth/blob/v1.0.0/README.ja.md) · [原論文 §6](https://doi.org/10.1070/SM9045) · [DOI](https://doi.org/10.5281/zenodo.24687390) |
-| 通常のラムゼー数とターゲット・ラムゼー数が異なる最小の正方格子はどれか | **3×3**。通常の数はちょうど **12**、ターゲットの数は **14以上**。また、十分に長い2段のはしごでも両者は異なる。 | [日本語の証明と2通りの列挙](https://github.com/Crazykimwipe/domino-target-ramsey/blob/v3.0.0/square-grids/README.ja.md) · [Lecomte の問い](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24687470) |
+| 通常のラムゼー数とターゲット・ラムゼー数が異なる最小の正方格子はどれか | **3×3**。通常の数はちょうど **12**、ターゲットの数は **14以上**。また、十分に長い2段のはしごでも両者は異なる。 | [日本語の証明と2通りの列挙](https://github.com/Crazykimwipe/target-ramsey-counterexamples/blob/v3.0.0/square-grids/README.ja.md) · [Lecomte の問い](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24687470) |
 | 5n+1 写像に4つ目の正周期があるなら、一周にいくつの奇数が必要か | **少なくとも21,306個**。奇数で $5n+1$、偶数で $n/2$ をそれぞれ1回と数えると70,777ステップ以上。局所最小点の個数を問わず成立する。4つ目の周期の存在は未解決。 | [日本語の証明・検算手順](https://github.com/Crazykimwipe/five-n-plus-one-cycles/blob/v1.0.0/README.ja.md) · [周期に関する Lean 補題](https://github.com/Crazykimwipe/five-n-plus-one-cycles/blob/v1.0.0/formal/Blocks.lean) · [DOI](https://doi.org/10.5281/zenodo.24687733) |
-| 通常のラムゼー数とターゲット・ラムゼー数が異なる最小のグラフは何か | **最小は5頂点・6辺**。両方を同時に達成するのは蝶ネクタイだけで、2つの数は **9 と 10**。5辺の全26型を除外した。6頂点のはしごでは 8 と 9。 | [日本語の証明と再現手順](https://github.com/Crazykimwipe/domino-target-ramsey/blob/v2.1.0/README.ja.md) · [Lean 証明](https://github.com/Crazykimwipe/domino-target-ramsey/tree/v2.1.0/formal) · [Lecomte の問い・注14](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24686238) |
+| 通常のラムゼー数とターゲット・ラムゼー数が異なる最小のグラフは何か | **最小は5頂点・6辺**。両方を同時に達成するのは蝶ネクタイだけで、2つの数は **9 と 10**。5辺の全26型を除外した。6頂点のはしごでは 8 と 9。 | [日本語の証明と再現手順](https://github.com/Crazykimwipe/target-ramsey-counterexamples/blob/v2.1.0/README.ja.md) · [Lean 証明](https://github.com/Crazykimwipe/target-ramsey-counterexamples/tree/v2.1.0/formal) · [Lecomte の問い・注14](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24686238) |
 | 円周を160等分したとき、すべての距離を時計回りに測るには目盛りがいくつ要るか | **最小は14点**。13点が表せる差は0を含めて最大157通り。256等分では17点を排除し、最小は18点か19点に絞った。512等分なら27点、1,024等分なら39点で足りる。 | [目盛りの座標と検証器](https://github.com/Crazykimwipe/cyclic-difference-covers/tree/v1.1.0) · [出題](https://mathoverflow.net/questions/262317/what-is-the-smallest-cardinality-of-a-self-linked-set-in-a-finite-cyclic-group) · [DOI](https://doi.org/10.5281/zenodo.24684383) |
 | 子の数が0か奇数に限られる平面木は、辺数とともにどう増えるか | OEIS A101785・A101786 で2026年11月27日に予想された、成長率から漸近定数を求める**2つの等式を証明**。重み付き平面木の共通の式から導ける。 | [証明と整数演算による検証](https://github.com/Crazykimwipe/weighted-plane-tree-asymptotics/tree/v1.0.1) · [DOI](https://doi.org/10.5281/zenodo.24684217) |
 | 反魔方陣を魔方陣の中央に置けるか | 一重の整数枠はすべてのサイズで不可能。4×4 では一律に 24 を加えれば**二重枠で必ず** 1〜64 の魔方陣にできる。 | [一重枠の証明と Lean](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.1) · [二重枠の構成と 8×8 の実例](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.1/two-rings) · [DOI](https://doi.org/10.5281/zenodo.24684088) |
@@ -21,7 +21,7 @@
 
 ## 残った問い
 
-3×3格子のターゲット・ラムゼー数はちょうどいくつか。14頂点あればどんな2色塗りでも格子に至る鎖を作れるかが、次の境目です。[13頂点で失敗する理由](https://github.com/Crazykimwipe/domino-target-ramsey/blob/v3.0.0/square-grids/README.ja.md)
+3×3格子のターゲット・ラムゼー数はちょうどいくつか。14頂点あればどんな2色塗りでも格子に至る鎖を作れるかが、次の境目です。[13頂点で失敗する理由](https://github.com/Crazykimwipe/target-ramsey-counterexamples/blob/v3.0.0/square-grids/README.ja.md)
 
 9×9魔方陣で、盤の端をまたぐ斜めの線を含む36本すべての和をそろえられるか。成立しうる和を3個に絞り、うち2個が平行移動で同値だと確認しました。残るのは本質的に異なる2例です。[未解決の2例と、既に除外できた構成](https://github.com/Crazykimwipe/pandigital-magic-squares/tree/v2.1.1/pandiagonal)
 
