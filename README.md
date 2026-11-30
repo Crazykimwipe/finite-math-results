@@ -22,6 +22,10 @@
 | 隣接する数の和からできる分割は、相異なる部分への分割にどれほど近いか | OEIS A390446 の既知の極限に対して、誤差の先頭2項と、任意の次数まで求める式を得た。極限そのものの証明は先行研究による。 | [漸近展開・先行研究・5,000項の検算](https://github.com/Crazykimwipe/adjacent-sums-asymptotics/tree/v1.0.1) · [DOI](https://doi.org/10.5281/zenodo.24684094) |
 | 格子の各マスが近傍の半数以上と違う色になる塗り方はいくつあるか | 幅3・4・5の帯で経験的に知られていた漸化式を証明。最小次数は順に 3、14、29。 | [小さな盤面での説明・証明](https://github.com/Crazykimwipe/majority-grid-recurrences/blob/v1.0.1/README.ja.md) · [DOI](https://doi.org/10.5281/zenodo.24684096) |
 
+## ZIP の原文復元
+
+関連する計算研究では、普通の ZIP の圧縮データに高々2ビットの反転があるとき、原文が一つに定まるかを調べました。174バイトのアーカイブには、同じサイズ・CRC に合う二つの異なる原文があります。実ファイルの復元実験、反例、探索の根拠を英語論文に収録しました。[ZIP 復元の論文と検証コード](https://github.com/Crazykimwipe/deflate-exact-recovery/tree/paper-2026-12-01)
+
 ## 残った問い
 
 3×3格子のターゲット・ラムゼー数はちょうどいくつか。14頂点あればどんな2色塗りでも格子に至る鎖を作れるかが、次の境目です。[13頂点で失敗する理由](https://github.com/Crazykimwipe/target-ramsey-counterexamples/blob/v3.0.0/square-grids/README.ja.md)
