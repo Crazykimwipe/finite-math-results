@@ -6,6 +6,7 @@
 
 | 問い | 結果 | 証明と再現手順 |
 |---|---|---|
+| 2 のべきから離れた長さでも、非重複符号の古典的な構成を漸近的に改善できるか | **できる**。十分大きいすべての長さで最適な先頭定数を達成する構成を証明した。原論文の二進の長さ列では、最適化した従来法より符号語数が漸近的に約 5.51% 多い。 | [日本語の解説・検証](https://github.com/Crazykimwipe/non-overlapping-codes/blob/v1.0.0/README.ja.md) · [出題論文第 VII 節](https://arxiv.org/html/2211.10309v4#S7) · [DOI](https://doi.org/10.5281/zenodo.24688725) |
 | 使用できる数字を自由に選んだとき、整数の表し方の数は一定のべき乗則に従うか | **任意の整数基数と有限な非負の数字集合**（0 と正の数字を含む）に対して必要十分条件を証明した。成立すれば指数と先頭係数も有限計算で得られる。 | [日本語の証明と判定器](https://github.com/Crazykimwipe/radix-digit-growth/blob/v1.1.0/general-radix/README.ja.md) · [Coons の問い・第3節](https://arxiv.org/html/2611.08109v1#S3) · [DOI](https://doi.org/10.5281/zenodo.24687597) |
 | 形が $1+x^a$ の二項式の積で、すべての Newman 2-円分多項式を表せるか | **表せない**。2018年の Protasov–Wang の予想に対する最小次数は13。唯一の最小反例には 1 次と 2 次の項があり、3 次の項がない。 | [8項の反例と日本語の証明](https://github.com/Crazykimwipe/radix-digit-growth/blob/v1.0.0/README.ja.md) · [原論文 §6](https://doi.org/10.1070/SM9045) · [DOI](https://doi.org/10.5281/zenodo.24687390) |
 | 通常のラムゼー数とターゲット・ラムゼー数が異なる最小の正方格子はどれか | **3×3**。通常の数はちょうど **12**、ターゲットの数は **14以上**。また、十分に長い2段のはしごでも両者は異なる。 | [日本語の証明と2通りの列挙](https://github.com/Crazykimwipe/target-ramsey-counterexamples/blob/v3.0.0/square-grids/README.ja.md) · [Lecomte の問い](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24687470) |
