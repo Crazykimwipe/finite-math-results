@@ -4,7 +4,7 @@
 
 | 問い | 結果 | 証明と再現手順 |
 |---|---|---|
-| 単色のはしごを作るには何頂点要るか。小さい図形から辺を使い回さずに並べるとどう変わるか | 6頂点のはしご（正方形2個が1辺を共有）について、通常のラムゼー数は **8**、ターゲット・ラムゼー数は **9**。9頂点の全274,668種類で同じ形の列が使える。 | [8頂点で失敗する塗り方と9頂点の全検証](https://github.com/Crazykimwipe/domino-target-ramsey/tree/v1.0.0) · [Lecomte の問い・注14](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24684735) |
+| 通常のラムゼー数とターゲット・ラムゼー数が異なる最小のグラフは何か | **最小は5頂点・6辺**。両方を同時に達成するのは蝶ネクタイだけで、2つの数は **9 と 10**。5辺の全26型を除外した。6頂点のはしごでは 8 と 9。 | [日本語の証明と再現手順](https://github.com/Crazykimwipe/domino-target-ramsey/blob/v2.0.0/README.ja.md) · [Lean 証明](https://github.com/Crazykimwipe/domino-target-ramsey/tree/v2.0.0/formal) · [Lecomte の問い・注14](https://arxiv.org/abs/2608.06446) · [DOI](https://doi.org/10.5281/zenodo.24685981) |
 | 円周を160等分したとき、すべての距離を時計回りに測るには目盛りがいくつ要るか | **最小は14点**。13点が表せる差は0を含めて最大157通り。256等分では17点を排除し、最小は18点か19点に絞った。512等分なら27点、1,024等分なら39点で足りる。 | [目盛りの座標と検証器](https://github.com/Crazykimwipe/cyclic-difference-covers/tree/v1.1.0) · [出題](https://mathoverflow.net/questions/262317/what-is-the-smallest-cardinality-of-a-self-linked-set-in-a-finite-cyclic-group) · [DOI](https://doi.org/10.5281/zenodo.24684383) |
 | 子の数が0か奇数に限られる平面木は、辺数とともにどう増えるか | OEIS A101785・A101786 で2026年11月27日に予想された、成長率から漸近定数を求める**2つの等式を証明**。重み付き平面木の共通の式から導ける。 | [証明と整数演算による検証](https://github.com/Crazykimwipe/weighted-plane-tree-asymptotics/tree/v1.0.1) · [DOI](https://doi.org/10.5281/zenodo.24684217) |
 | 反魔方陣を魔方陣の中央に置けるか | 一重の整数枠はすべてのサイズで不可能。4×4 では一律に 24 を加えれば**二重枠で必ず** 1〜64 の魔方陣にできる。 | [一重枠の証明と Lean](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.1) · [二重枠の構成と 8×8 の実例](https://github.com/Crazykimwipe/centered-antimagic-obstruction/tree/v2.0.1/two-rings) · [DOI](https://doi.org/10.5281/zenodo.24684088) |
