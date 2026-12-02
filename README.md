@@ -6,6 +6,7 @@
 
 | 論文・プレプリント | 原稿の版 | 引用 |
 |---|---|---|
+| [3×3行列積・23乗算での44加算の普遍下界](https://doi.org/10.5281/zenodo.24757002) | 1.0 | [DOI](https://doi.org/10.5281/zenodo.24757003) · [証明・再現コード](https://github.com/Crazykimwipe/rank23-addition-lower-bound) |
 | [欠損したZIPから、どの数字と文章を確定できるか](https://doi.org/10.5281/zenodo.24745595) | 1.0.0 | [DOI](https://doi.org/10.5281/zenodo.24745596) |
 | [非重複符号の漸近構成と最適性の閾値（統合稿）](https://doi.org/10.5281/zenodo.24688724) | 3.0.0 | [DOI](https://doi.org/10.5281/zenodo.24694922) |
 | [ファイルサイズを増やさずZIPの2ビット誤りを訂正する](https://doi.org/10.5281/zenodo.24725089) | paper-2026-12-02 | [DOI](https://doi.org/10.5281/zenodo.24725090) |
@@ -21,6 +22,7 @@
 
 | 論文・プレプリント | 原稿の版 | 引用 |
 |---|---|---|
+| [2段はしごのターゲット・ラムゼー数](https://github.com/Crazykimwipe/two-row-ladder-target-ramsey) | 1.0.0 | [論文・独立検証器](https://github.com/Crazykimwipe/two-row-ladder-target-ramsey) |
 | [基数展開の桁成長と最小反例](https://doi.org/10.5281/zenodo.24687389) | 1.1.0 | [DOI](https://doi.org/10.5281/zenodo.24687597) |
 | [法160の最小巡回差被覆](https://doi.org/10.5281/zenodo.24684050) | 1.1.0 | [DOI](https://doi.org/10.5281/zenodo.24684383) |
 | [ターゲット・ラムゼー数の最小反例](https://doi.org/10.5281/zenodo.24684734) | 3.0.0 | [DOI](https://doi.org/10.5281/zenodo.24687470) |
