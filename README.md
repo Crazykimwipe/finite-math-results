@@ -11,6 +11,15 @@
 | [非重複符号の漸近構成と最適性の閾値（統合稿）](https://doi.org/10.5281/zenodo.24688724) | 3.0.0 | [DOI](https://doi.org/10.5281/zenodo.24694922) |
 | [ファイルサイズを増やさずZIPの2ビット誤りを訂正する](https://doi.org/10.5281/zenodo.24725089) | paper-2026-12-02 | [DOI](https://doi.org/10.5281/zenodo.24725090) |
 
+## 研究草稿・実験ツール
+
+| 成果 | 対象・再現資料 |
+|---|---|
+| [3×3行列積のカタログに対する57加算下界](https://github.com/Crazykimwipe/reproducible-research-notes/blob/main/rank23-catalogue/paper.pdf) | 62,029公式とその基底変換。[検証器](https://github.com/Crazykimwipe/reproducible-research-notes/tree/main/rank23-catalogue) |
+| [4×4行列積の47乗算公式に現れる標数2の成分](https://github.com/Crazykimwipe/reproducible-research-notes/blob/main/rank47-components/paper.pdf) | 二進の5代表についての局所的な障害。[検証器](https://github.com/Crazykimwipe/reproducible-research-notes/tree/main/rank47-components) |
+| [Git差分による変更行カバレッジの変動](https://github.com/Crazykimwipe/reproducible-research-notes/tree/main/changed-line-coverage) | 同一PRの再実験で15/19と16/20。入力取得・再現スクリプト付き。 |
+| [候補パッチの一行差を抽出するツール](https://github.com/Crazykimwipe/reproducible-research-notes/tree/main/patch-comparison) | 同じ課題の合格・不合格候補をGitツリー単位で比較。 |
+
 ## 符号理論の関連稿
 
 | 論文・プレプリント | 原稿の版 | 引用 |
